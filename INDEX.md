@@ -1,3 +1,5 @@
+© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
+
 # Xgo Mega-Data Contracts — Index
 
 Original Xgo code. **UNAUDITED / EDUCATIONAL ONLY. Testnet first. No mainnet deployment.**

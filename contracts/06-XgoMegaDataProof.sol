@@ -1,3 +1,5 @@
+// Copyright © 2026 Joel Garland / Xgo — All Rights Reserved.
+// Do not copy, redistribute or use commercially without permission.
 // SPDX-License-Identifier: MIT
 // XgoMegaDataProof — proof of storage / integrity for large datasets.
 // Original Xgo code. UNAUDITED / EDUCATIONAL ONLY.
